@@ -13,3 +13,5 @@ Projektiks on 3 rataga ja 2 mootoriga robot mis liigub puldiga läbi reciver-i. 
 
 ### Skeemid ja ehitus
 <img width="527" height="625" alt="image" src="https://github.com/user-attachments/assets/5cbc58d8-96b7-4e17-b426-f817c960015c" />
+<img width="600" height="766" alt="Kuvatõmmis 2026-01-27 093617" src="https://github.com/user-attachments/assets/1c10471e-9daa-4618-a41a-345139198f8b" />
+
