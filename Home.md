@@ -8,3 +8,8 @@ Projekti eesmärk on ehitada robot mis peab liikuma teatud maa kasutades midagi 
 ***
 ### Projekti ja Roboti kirjeldus
 Projektiks on 3 rataga ja 2 mootoriga robot mis liigub puldiga läbi reciver-i. Inspiratsiooni sain vidoest "Arduino Uno R3: Digitalwrite your First Robot Car"
+
+***
+
+### Skeemid ja ehitus
+<img width="527" height="625" alt="image" src="https://github.com/user-attachments/assets/5cbc58d8-96b7-4e17-b426-f817c960015c" />
